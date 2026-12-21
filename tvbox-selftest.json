@@ -1,0 +1,18 @@
+{
+  "spider": "",
+  "wallpaper": "",
+  "warningText": "TVBox JS 运行时自检",
+  "sites": [
+    {
+      "key": "guo_selftest",
+      "name": "运行时自检",
+      "type": 3,
+      "api": "https://fastly.jsdelivr.net/gh/guyeujian/guoapp-tvbox@main/selftest.js",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0,
+      "ext": "",
+      "remarks": "不联网，只看环境"
+    }
+  ]
+}
