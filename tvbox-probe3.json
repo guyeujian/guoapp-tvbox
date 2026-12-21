@@ -1,0 +1,37 @@
+{
+  "spider": "https://cnb.cool/xbvip666/vip/-/git/raw/main/666.jar?v=f7565db37b52555caf7cc35a2bdc413d;md5;f7565db37b52555caf7cc35a2bdc413d",
+  "wallpaper": "",
+  "warningText": "探针3",
+  "sites": [
+    {
+      "key": "p3a",
+      "name": "A_XBPQ_ext纯URL",
+      "type": 3,
+      "api": "csp_XBPQ",
+      "ext": "https://fastly.jsdelivr.net/gh/guyeujian/guoapp-tvbox@main/probe3.js",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    },
+    {
+      "key": "p3b",
+      "name": "B_XBPQ_ext为JSON",
+      "type": 3,
+      "api": "csp_XBPQ",
+      "ext": "{\"js\":\"https://fastly.jsdelivr.net/gh/guyeujian/guoapp-tvbox@main/probe3.js\"}",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    },
+    {
+      "key": "p3c",
+      "name": "C_api即js地址",
+      "type": 3,
+      "api": "https://fastly.jsdelivr.net/gh/guyeujian/guoapp-tvbox@main/probe3.js",
+      "ext": "",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    }
+  ]
+}
