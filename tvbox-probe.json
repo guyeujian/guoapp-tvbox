@@ -1,0 +1,27 @@
+{
+  "spider": "",
+  "wallpaper": "",
+  "warningText": "接口探针",
+  "sites": [
+    {
+      "key": "probe_xbpq",
+      "name": "A_cspXBPQ_ext",
+      "type": 3,
+      "api": "csp_XBPQ",
+      "ext": "https://fastly.jsdelivr.net/gh/guyeujian/guoapp-tvbox@main/xbpq-probe.js",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    },
+    {
+      "key": "probe_js",
+      "name": "B_直链js",
+      "type": 3,
+      "api": "https://fastly.jsdelivr.net/gh/guyeujian/guoapp-tvbox@main/xbpq-probe.js",
+      "ext": "",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    }
+  ]
+}
