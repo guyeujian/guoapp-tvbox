@@ -1,0 +1,17 @@
+{
+  "spider": "https://cnb.cool/xbvip666/vip/-/git/raw/main/666.jar?v=f7565db37b52555caf7cc35a2bdc413d;md5;f7565db37b52555caf7cc35a2bdc413d",
+  "wallpaper": "",
+  "warningText": "Python 源测试：鬼片网",
+  "sites": [
+    {
+      "key": "py_guipian",
+      "name": "鬼片网(Python)",
+      "type": 3,
+      "api": "https://fastly.jsdelivr.net/gh/guyeujian/guoapp-tvbox@main/guipian.py",
+      "ext": "",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    }
+  ]
+}
