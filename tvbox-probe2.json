@@ -1,0 +1,27 @@
+{
+  "spider": "https://cnb.cool/xbvip666/vip/-/git/raw/main/666.jar?v=f7565db37b52555caf7cc35a2bdc413d;md5;f7565db37b52555caf7cc35a2bdc413d",
+  "wallpaper": "",
+  "warningText": "接口探针(带jar)",
+  "sites": [
+    {
+      "key": "probe_xbpq",
+      "name": "A_XBPQ_ext",
+      "type": 3,
+      "api": "csp_XBPQ",
+      "ext": "https://fastly.jsdelivr.net/gh/guyeujian/guoapp-tvbox@main/xbpq-probe.js",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    },
+    {
+      "key": "probe_js",
+      "name": "B_直链js",
+      "type": 3,
+      "api": "https://fastly.jsdelivr.net/gh/guyeujian/guoapp-tvbox@main/xbpq-probe.js",
+      "ext": "",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    }
+  ]
+}
