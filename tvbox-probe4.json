@@ -1,0 +1,31 @@
+{
+  "spider": "https://cnb.cool/xbvip666/vip/-/git/raw/main/666.jar?v=f7565db37b52555caf7cc35a2bdc413d;md5;f7565db37b52555caf7cc35a2bdc413d",
+  "wallpaper": "",
+  "warningText": "探针4：JS返回格式 + Python源",
+  "sites": [
+    {
+      "key": "jA", "name": "A_JS数组格式", "type": 3,
+      "api": "csp_XBPQ",
+      "ext": "{\"js\":\"https://fastly.jsdelivr.net/gh/guyeujian/guoapp-tvbox@main/jA.js\"}",
+      "searchable": 1, "quickSearch": 1, "filterable": 0
+    },
+    {
+      "key": "jB", "name": "B_JS_list包裹", "type": 3,
+      "api": "csp_XBPQ",
+      "ext": "{\"js\":\"https://fastly.jsdelivr.net/gh/guyeujian/guoapp-tvbox@main/jB.js\"}",
+      "searchable": 1, "quickSearch": 1, "filterable": 0
+    },
+    {
+      "key": "jC", "name": "C_JS字符串格式", "type": 3,
+      "api": "csp_XBPQ",
+      "ext": "{\"js\":\"https://fastly.jsdelivr.net/gh/guyeujian/guoapp-tvbox@main/jC.js\"}",
+      "searchable": 1, "quickSearch": 1, "filterable": 0
+    },
+    {
+      "key": "py1", "name": "D_Python源", "type": 3,
+      "api": "https://fastly.jsdelivr.net/gh/guyeujian/guoapp-tvbox@main/probe.py",
+      "ext": "",
+      "searchable": 1, "quickSearch": 1, "filterable": 0
+    }
+  ]
+}
