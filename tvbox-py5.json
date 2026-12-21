@@ -1,0 +1,27 @@
+{
+  "spider": "https://cnb.cool/xbvip666/vip/-/git/raw/main/666.jar?v=f7565db37b52555caf7cc35a2bdc413d;md5;f7565db37b52555caf7cc35a2bdc413d",
+  "wallpaper": "",
+  "warningText": "Python 源：爱看机器人 + 韩小圈2",
+  "sites": [
+    {
+      "key": "py_ikb",
+      "name": "爱看机器人(Python)",
+      "type": 3,
+      "api": "https://fastly.jsdelivr.net/gh/guyeujian/guoapp-tvbox@main/ikanbot.py",
+      "ext": "",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    },
+    {
+      "key": "py_hxq2",
+      "name": "韩小圈2(Python)",
+      "type": 3,
+      "api": "https://fastly.jsdelivr.net/gh/guyeujian/guoapp-tvbox@main/hanxiaoquan_v2.py",
+      "ext": "",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    }
+  ]
+}
